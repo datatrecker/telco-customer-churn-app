@@ -243,8 +243,4 @@ if submitted:
     with st.expander('Ver linha enviada (debug)'):
         st.write(pd.DataFrame([row]).T)
 
-st.caption('Obs.: 
-- Variáveis numéricas nulas são imputadas com a **mediana**. 
-- Variáveis categóricas são imputadas pelo **modo** e codificadas via **One-Hot**. 
-- Numéricas são **padronizadas** (z-score). 
-- Modelo: **LogisticRegression** (class_weight="balanced").')
+    st.caption('Obs.: \n- Variáveis numéricas nulas são imputadas com a **mediana**. \n- Variáveis categóricas são imputadas pelo **modo** e codificadas via **One-Hot**. \n- Numéricas são **padronizadas** (z-score). \n- Modelo: **LogisticRegression** (class_weight="balanced").')
